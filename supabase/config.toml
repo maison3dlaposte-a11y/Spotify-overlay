@@ -1,0 +1,10 @@
+project_id = "poujdnmzoynncbtmclsn"
+
+[functions.spotify-current-track]
+verify_jwt = false
+
+[functions.spotify-auth]
+verify_jwt = false
+
+[functions.spotify-auth-url]
+verify_jwt = false
